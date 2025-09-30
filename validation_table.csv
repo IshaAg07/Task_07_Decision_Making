@@ -1,0 +1,9 @@
+Question,LLM Answer,Ground Truth,Status,Notes
+How many games did this team play?,15,15,Correct,-
+What was the team's average goals per game?,13,13.2,Correct,Rounded by LLM
+What was the team's average assists per game?,0.39,5.4,Incorrect,LLM used wrong denominator
+Which player had the highest shot accuracy?,Player A,Player A,Correct,Verified
+Which player committed the most turnovers?,Player B,Player B,Correct,Verified
+Which player had the most ground balls?,Player C,Player C,Correct,Verified
+Who scored the most goals this season?,Player D,Player D,Correct,Verified
+Who was the most improved player this season?,Player E,Not measurable,Unsupported,No season-over-season data
